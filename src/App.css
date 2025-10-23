@@ -1,0 +1,14 @@
+.popup{
+  width: 500px;
+  height: 500px;
+  border-radius: 15px;
+  box-shadow: 0 0 8px black;
+}
+
+.app{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
